@@ -2,201 +2,212 @@
   {
     "id": 1,
     "name": "Rohit Mahadik",
-    "age": 21,
+    "age": 27,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "rohit@example.com",
-    "course": "Computer Science",
-    "year": 3,
-    "isActive": true
+    "course": "Computer Science"
   },
   {
     "id": 2,
-    "name": "Ananya Sharma",
-    "age": 20,
+    "name": "string",
+    "age": 1,
+    "age_group": "Adult",
     "gender": "Female",
-    "email": "ananya@example.com",
-    "course": "Information Technology",
-    "year": 2,
-    "isActive": true
+    "email": "vk@example.com",
+    "course": "string"
   },
   {
     "id": 3,
     "name": "Arjun Patel",
     "age": 22,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "arjun@example.com",
-    "course": "Mechanical Engineering",
-    "year": 4,
-    "isActive": false
+    "course": "Mechanical Engineering"
   },
   {
     "id": 4,
     "name": "Priya Verma",
     "age": 19,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "priya@example.com",
-    "course": "Electronics Engineering",
-    "year": 1,
-    "isActive": true
+    "course": "Electronics Engineering"
   },
   {
     "id": 5,
     "name": "Karan Mehta",
     "age": 20,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "karan@example.com",
-    "course": "Civil Engineering",
-    "year": 2,
-    "isActive": true
+    "course": "Civil Engineering"
   },
   {
     "id": 6,
     "name": "Sneha Kulkarni",
     "age": 21,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "sneha@example.com",
-    "course": "Computer Science",
-    "year": 3,
-    "isActive": true
+    "course": "Computer Science"
   },
   {
     "id": 7,
     "name": "Vikram Singh",
     "age": 22,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "vikram@example.com",
-    "course": "Information Technology",
-    "year": 4,
-    "isActive": false
+    "course": "Information Technology"
   },
   {
     "id": 8,
     "name": "Meera Iyer",
     "age": 19,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "meera@example.com",
-    "course": "Mechanical Engineering",
-    "year": 1,
-    "isActive": true
+    "course": "Mechanical Engineering"
   },
   {
     "id": 9,
     "name": "Aditya Rao",
     "age": 20,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "aditya@example.com",
-    "course": "Electronics Engineering",
-    "year": 2,
-    "isActive": true
+    "course": "Electronics Engineering"
   },
   {
     "id": 10,
     "name": "Kavya Nair",
     "age": 21,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "kavya@example.com",
-    "course": "Civil Engineering",
-    "year": 3,
-    "isActive": false
+    "course": "Civil Engineering"
   },
   {
     "id": 11,
     "name": "Rahul Desai",
     "age": 22,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "rahul@example.com",
-    "course": "Computer Science",
-    "year": 4,
-    "isActive": true
+    "course": "Computer Science"
   },
   {
     "id": 12,
     "name": "Ishita Joshi",
     "age": 19,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "ishita@example.com",
-    "course": "Information Technology",
-    "year": 1,
-    "isActive": true
+    "course": "Information Technology"
   },
   {
     "id": 13,
     "name": "Manav Gupta",
     "age": 20,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "manav@example.com",
-    "course": "Mechanical Engineering",
-    "year": 2,
-    "isActive": true
+    "course": "Mechanical Engineering"
   },
   {
     "id": 14,
     "name": "Riya Chawla",
     "age": 21,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "riya@example.com",
-    "course": "Electronics Engineering",
-    "year": 3,
-    "isActive": false
+    "course": "Electronics Engineering"
   },
   {
     "id": 15,
     "name": "Siddharth Bose",
     "age": 22,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "siddharth@example.com",
-    "course": "Civil Engineering",
-    "year": 4,
-    "isActive": true
+    "course": "Civil Engineering"
   },
   {
     "id": 16,
     "name": "Neha Kapoor",
     "age": 19,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "neha@example.com",
-    "course": "Computer Science",
-    "year": 1,
-    "isActive": true
+    "course": "Computer Science"
   },
   {
     "id": 17,
     "name": "Aarav Shah",
     "age": 20,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "aarav@example.com",
-    "course": "Information Technology",
-    "year": 2,
-    "isActive": false
+    "course": "Information Technology"
   },
   {
     "id": 18,
     "name": "Pooja Menon",
     "age": 21,
+    "age_group": "Adult",
     "gender": "Female",
     "email": "pooja@example.com",
-    "course": "Mechanical Engineering",
-    "year": 3,
-    "isActive": true
+    "course": "Mechanical Engineering"
   },
   {
     "id": 19,
     "name": "Nikhil Reddy",
     "age": 22,
+    "age_group": "Adult",
     "gender": "Male",
     "email": "nikhil@example.com",
-    "course": "Electronics Engineering",
-    "year": 4,
-    "isActive": true
+    "course": "Electronics Engineering"
   },
   {
-    "id": 20,
-    "name": "Tara Fernandes",
-    "age": 19,
-    "gender": "Female",
-    "email": "tara@example.com",
-    "course": "Civil Engineering",
-    "year": 1,
-    "isActive": true
+    "name": "Kamlesh Kumar",
+    "age": 33,
+    "email": "Kamlesh@kam.com",
+    "course": "Data Science",
+    "age_group": "Adult",
+    "id": 21
+  },
+  {
+    "name": "Pravin Kumar",
+    "age": 33,
+    "email": "praving@p.com",
+    "course": "Data Science",
+    "age_group": "Adult",
+    "id": 22
+  },
+  {
+    "name": "Kavi",
+    "age": 12,
+    "email": "Kavi@kalash.com",
+    "course": "CSE",
+    "age_group": "Child",
+    "id": 23
+  },
+  {
+    "name": "Minal",
+    "age": 12,
+    "email": "Mina@google.com",
+    "course": "CSE",
+    "age_group": "Child",
+    "id": 24
+  },
+  {
+    "name": "Govinda Back",
+    "age": 56,
+    "email": "GB@gmail.com",
+    "course": "C++",
+    "age_group": "Adult",
+    "id": 25
   }
 ]
